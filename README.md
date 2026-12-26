@@ -7,7 +7,7 @@ A responsive, accessible, multi-page portfolio website built for **Workora Web D
 **GitHub:** https://github.com/saranya20068-star  
 **LinkedIn:** https://www.linkedin.com/in/saranya-n-702706329/  
 **Career interests:** Web Development and Cloud Computing  
-**See it live:** `[PLACEHOLDER — Add your deployed GitHub Pages or Netlify URL here]`
+**See it live:** https://saranya20068-star.github.io/saranya-portfolio/
 
 ![Saranya N. portfolio home page](screenshot.png)
 
